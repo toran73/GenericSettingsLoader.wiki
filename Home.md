@@ -1,8 +1,10 @@
-GenericSettingsLoader is intended to be used like this!
+GenericSettingsLoader
 
-MyApplicationSettingsItem is any object that is serializable!
+The GenericSettingsLoader library is intended to be used like this!
 
+SettingsHandler<T> is the main class.
 
+```
 public class MyApplicationSettingsItem
 {
         public string MyField;
@@ -32,7 +34,7 @@ public class MyApplication
             // Settings.MyField will have the value of "Hello World!"
         }
 }
-
+```
 Thats it!
 
 There are tons of possible features where automatic commit on "Property Change Notification" is the most obvious i think...
